@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>NightJar</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1230"/>
+      <stop offset="1" stop-color="#1c2f66"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.42" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#fff6d8"/>
+      <stop offset="0.7" stop-color="#f4dc9a"/>
+      <stop offset="1" stop-color="#e3be6a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#f4dc9a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f4dc9a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="92" cy="96" r="3" opacity="0.9"/>
+    <circle cx="150" cy="150" r="2" opacity="0.6"/>
+    <circle cx="70" cy="330" r="2.5" opacity="0.7"/>
+    <circle cx="430" cy="380" r="3" opacity="0.8"/>
+    <circle cx="420" cy="90" r="2" opacity="0.6"/>
+    <circle cx="380" cy="440" r="2" opacity="0.5"/>
+    <circle cx="120" cy="430" r="2" opacity="0.6"/>
+  </g>
+  <!-- the moon -->
+  <circle cx="256" cy="236" r="190" fill="url(#glow)"/>
+  <circle cx="256" cy="236" r="138" fill="url(#moon)"/>
+  <circle cx="206" cy="196" r="18" fill="#e8c983" opacity="0.45"/>
+  <circle cx="300" cy="290" r="26" fill="#e8c983" opacity="0.35"/>
+  <circle cx="318" cy="176" r="10" fill="#e8c983" opacity="0.4"/>
+  <!-- the nightjar in flight: long pointed wings, white wing bars -->
+  <path fill="#0b1022" d="M256 228
+    C246 228 239 235 237 245
+    C212 232 168 206 116 190
+    C94 183 72 180 50 182
+    C82 204 128 236 168 258
+    C190 270 208 284 222 298
+    C229 314 235 332 239 354
+    L230 396 L256 378 L282 396 L273 354
+    C277 332 283 314 290 298
+    C304 284 322 270 344 258
+    C384 236 430 204 462 182
+    C440 180 418 183 396 190
+    C344 206 300 232 275 245
+    C273 235 266 228 256 228 Z"/>
+  <ellipse cx="112" cy="203" rx="16" ry="5" fill="#f5f1e6" transform="rotate(22 112 203)"/>
+  <ellipse cx="400" cy="203" rx="16" ry="5" fill="#f5f1e6" transform="rotate(-22 400 203)"/>
+</svg>
