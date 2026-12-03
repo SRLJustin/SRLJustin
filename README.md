@@ -2,7 +2,7 @@
 
 # Justin
 
-Network and systems administrator · developer at RoeLite · script writer at TeeMob
+Network, systems and software engineer · developer at RoeLite · script writer at TeeMob
 
 [![Follow](https://img.shields.io/github/followers/SRLJustin?label=Follow&style=for-the-badge&logo=github&logoColor=white&color=ea4aaa&labelColor=24292f)](https://github.com/SRLJustin)
 ![Profile Views](https://komarev.com/ghpvc/?username=SRLJustin&color=24292f&style=for-the-badge)
