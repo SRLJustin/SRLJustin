@@ -27,7 +27,7 @@ Desktop client, plugin platform and tooling for Old School RuneScape and private
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
-**Plugins and API:** shared plugin API across OSRS and the private-server builds; Theatre of Blood, Chambers of Xeric, Nex and Slayer automation
+**Plugins and API:** shared plugin API across OSRS and the private-server builds
 <br>
 **World Walker:** pathfinding across the whole map, with doors, stiles, tolls, transports and members gates
 <br>
