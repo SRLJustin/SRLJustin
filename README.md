@@ -11,7 +11,7 @@ Network and systems administrator · developer at RoeLite · script writer at Te
 
 ### [RoeLite](https://roelite.net)
 
-<img src="https://roelite.net/img/logo.gif" width="80" alt="RoeLite">
+<img src="assets/roelite.webp" width="80" alt="RoeLite">
 
 Core developer since 2023
 
