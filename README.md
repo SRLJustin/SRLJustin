@@ -77,7 +77,7 @@ Every character plays its own way: its own task order, goals and banking habits
 <td align="center" width="25%"><img src="assets/teemob-scurrius.png" width="64" alt=""><br><b>Scurrius</b><br><sub>Melee or ranged, switches prayers, dodges the rocks</sub></td>
 </tr>
 <tr>
-<td align="center"><b>Doom of Mokhaiotl</b><br><sub>Solo delves to the level you set</sub></td>
+<td align="center"><img src="assets/teemob-doomofmokhaiotl.png" width="64" alt=""><br><b>Doom of Mokhaiotl</b><br><sub>Solo delves to the level you set</sub></td>
 <td align="center"><img src="assets/teemob-masteringmixology.png" width="64" alt=""><br><b>Mastering Mixology</b><br><sub>Quests, Herblore and the minigame, end to end</sub></td>
 <td align="center"><img src="assets/teemob-tutorialisland.png" width="64" alt=""><br><b>Tutorial Island</b><br><sub>Normal, Ironman, Hardcore or Ultimate</sub></td>
 <td align="center"><img src="assets/teemob-powerskiller.png" width="64" alt=""><br><b>PowerSkiller</b><br><sub>F2P Woodcutting, Mining and Fishing</sub></td>
