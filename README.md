@@ -138,11 +138,37 @@ MCP server so an AI assistant can drive it
 
 ---
 
+### [Beam](https://github.com/SRLJustin/Beam)
+
+<img src="assets/beam.svg" width="80" alt="Beam">
+
+Turns a Google TV or Android TV into a second Mac display over Wi-Fi, no cables or AirPlay
+
+`~40 ms round trip` · `~55 fps` · `hardware video on both ends`
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android_TV-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+Adds a real extra display to macOS through the private CGVirtualDisplay API
+<br>
+Captures it with ScreenCaptureKit and encodes low-latency H.264 with VideoToolbox
+<br>
+TV app decodes straight to the screen with MediaCodec and acknowledges every frame, so lag can't build up
+<br>
+Finds the TV on the network by itself, extend or mirror, up to 4K HiDPI
+<br>
+TV app built with the plain Android SDK, no Gradle
+
+---
+
 ### Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
