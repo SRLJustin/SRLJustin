@@ -31,10 +31,6 @@ Desktop client, plugin platform and tooling for Old School RuneScape and private
 <br>
 **World Walker:** pathfinding across the whole map, with doors, stiles, tolls, transports and members gates
 <br>
-**RoeModel:** 3D model editor for game-ready models, with posing, glTF and OBJ export and an MCP interface
-<br>
-**RoeProx:** records and replays game sessions through a proxy, used to build and debug plugins
-<br>
 **AI workflows:** Claude Code skills that drive plugin, game-update and server work
 
 ---
