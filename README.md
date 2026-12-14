@@ -86,11 +86,7 @@ Every character plays its own way: its own task order, goals and banking habits
 
 <img src="assets/atlas-forge.png" width="80" alt="">
 
-**A self-hosted system that investigates bugs, tests patches and checks the results in-game**
-
-I built Atlas Forge to follow a bug in srlAutoMax from a player's Discord upload to the game tick that proves the fix worked.
-
-`200+ in-game checks` · `7 task types` · `2 AI providers`
+Self-hosted dashboard for tracking and fixing bugs in srlAutoMax
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -98,25 +94,11 @@ I built Atlas Forge to follow a bug in srlAutoMax from a player's Discord upload
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<table>
-<tr><td align="left">
-
-**Three clicks, zero entries**
-
-In Fight Arena, the client successfully clicked the door three times. The guard turned the player away every time. An automatic gear swap had removed the player's disguise.
-
-The fix keeps both disguise pieces equipped. Atlas Forge marked it verified when a later run showed the player **inside the arena**.
-
-</td></tr>
-</table>
-
-**Triage** · Matches Discord logs to Atlas reports, groups duplicates and prioritises critical failures
+Matches player logs from Discord to incident reports, down to the script build and game tick
 <br>
-**Repair** · Routes work to Codex or Claude Code in isolated workspaces to replay failures, test patches and push fixes
+Runs Codex and Claude Code in isolated checkouts to reproduce bugs, test changes and push fixes
 <br>
-**Verification** · Tracks each patch across builds and reopens the incident if the same check fails again
-
-I can follow each investigation in a live console, add context or request an immediate review. If one provider hits its limit, the other can take over.
+Shows what each agent is working on and tracks whether fixes hold up in later runs
 
 ---
 
