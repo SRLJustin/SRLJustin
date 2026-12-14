@@ -82,6 +82,25 @@ Every character plays its own way: its own task order, goals and banking habits
 
 ---
 
+### Atlas Forge
+
+<img src="assets/atlas-forge.png" width="80" alt="Atlas Forge">
+
+I built Atlas Forge to turn incident reports and player logs into tested fixes for srlAutoMax
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+
+Matches Discord log uploads to Atlas incidents and flags critical failures
+<br>
+Routes investigations to Codex or Claude Code to diagnose bugs, run tests and push fixes
+<br>
+Tracks each fix from the first report to live verification and flags regressions
+
+---
+
 ### [OpenOSRS](https://github.com/open-osrs)
 
 <img src="https://github.com/open-osrs.png" width="80" alt="OpenOSRS">
