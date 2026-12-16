@@ -39,44 +39,41 @@ Desktop client, plugin platform and tooling for Old School RuneScape and private
 
 <img src="https://teemob.net/apple-touch-icon.png" width="80" alt="TeeMob">
 
-Script writer and developer · `9 scripts` from account building to solo raids
+I develop `10 scripts` for Old School RuneScape, from a character's first steps on Tutorial Island to solo raids.
 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<img src="assets/teemob-accountbuilder.png" width="64" alt="srlAccountBuilder">
+#### srlAutoMax
 
-**srlAccountBuilder**: takes a fresh account from Tutorial Island through every F2P quest it does and on to 99s, unattended
+Set the goals for each character and AutoMax picks what to do next across free-to-play and members worlds.
 
-`48K+ lines of Java` · `15+ quests proven live` · `20 random events solved`
+`20+ quests completed in live tests` · `Main, Ironman and Hardcore Ironman`
 
-Quests solved from the game's own state: lever puzzles, mirror puzzles, cutscenes and boss fights
-<br>
-Plans its own supplies: earns the coins, buys on the Grand Exchange, brings food and an escape teleport to every fight
-<br>
-Fights bosses by their mechanics: sidesteps Brutus's charges, fights Elvarg with water spells
-<br>
-Free-to-play combat, gathering and production skills up to 99
-<br>
-Full Ironman mode: gathers its own quest items and buys only from NPC shops
-<br>
-Every character plays its own way: its own task order, goals and banking habits
+**Quest planning** · Pick Animal Magnetism and AutoMax can work through prerequisite quests first. If the character still needs Crafting, it trains to the required level, then returns to the activity schedule.
 
-<br>
+**Activity balance** · Early accounts spend more time questing. As total level rises, the default schedule shifts towards Slayer and bosses. You can also set your own mix or share a goal profile between characters.
+
+**Ironman supplies** · In live tests of Doric's Quest, AutoMax bought clay on the Grand Exchange for a main. On an Ironman, it mined the clay and ore south-west of Varrock.
+
+#### More TeeMob scripts
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="assets/teemob-tombsofamascut.png" width="64" alt=""><br><b>Tombs of Amascut</b><br><sub>Solo raids</sub></td>
-<td align="center" width="25%"><img src="assets/teemob-phosanisnightmare.png" width="64" alt=""><br><b>Phosani's Nightmare</b><br><sub>Solo, crush with a staff switch for the totems</sub></td>
-<td align="center" width="25%"><img src="assets/teemob-fightcaves.png" width="64" alt=""><br><b>Fight Caves</b><br><sub>Fire capes with ranged, prays against every attack</sub></td>
-<td align="center" width="25%"><img src="assets/teemob-scurrius.png" width="64" alt=""><br><b>Scurrius</b><br><sub>Melee or ranged, switches prayers, dodges the rocks</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-accountbuilder.png" width="64" alt=""><br><b>srlAccountBuilder</b><br><sub>Build an ordered list of up to 100 F2P training and quest tasks</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-tutorialisland.png" width="64" alt=""><br><b>Tutorial Island</b><br><sub>Resume at any stage and reach Lumbridge as a main, Ironman, Hardcore or Ultimate</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-powerskiller.png" width="64" alt=""><br><b>PowerSkiller</b><br><sub>Train Woodcutting, Mining or Fishing in place and drop the haul</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/teemob-doomofmokhaiotl.png" width="64" alt=""><br><b>Doom of Mokhaiotl</b><br><sub>Solo delves to the level you set</sub></td>
-<td align="center"><img src="assets/teemob-masteringmixology.png" width="64" alt=""><br><b>Mastering Mixology</b><br><sub>Quests, Herblore and the minigame, end to end</sub></td>
-<td align="center"><img src="assets/teemob-tutorialisland.png" width="64" alt=""><br><b>Tutorial Island</b><br><sub>Normal, Ironman, Hardcore or Ultimate</sub></td>
-<td align="center"><img src="assets/teemob-powerskiller.png" width="64" alt=""><br><b>PowerSkiller</b><br><sub>F2P Woodcutting, Mining and Fishing</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-tombsofamascut.png" width="64" alt=""><br><b>Tombs of Amascut</b><br><sub>Plan solo raids with custom path order, invocations and supply choices</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-phosanisnightmare.png" width="64" alt=""><br><b>Phosani's Nightmare</b><br><sub>Switch from crush gear to magic for the totems and restock between trips</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-fightcaves.png" width="64" alt=""><br><b>Fight Caves</b><br><sub>Use ranged safespots and repeat runs up to a fire cape target</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/teemob-scurrius.png" width="64" alt=""><br><b>Scurrius</b><br><sub>Fight in a private instance with melee, ranged or magic</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-doomofmokhaiotl.png" width="64" alt=""><br><b>Doom of Mokhaiotl</b><br><sub>Claim loot at a chosen depth, on a unique drop or when supplies run low</sub></td>
+<td align="center" width="33%"><img src="assets/teemob-masteringmixology.png" width="64" alt=""><br><b>Mastering Mixology</b><br><sub>Train Herblore, unlock Varlamore and play the minigame on Aldarin</sub></td>
 </tr>
 </table>
 
