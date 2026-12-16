@@ -86,7 +86,9 @@ Every character plays its own way: its own task order, goals and banking habits
 
 <img src="assets/atlas-forge.png" width="80" alt="">
 
-Self-hosted dashboard for tracking and fixing bugs in srlAutoMax
+I built Atlas Forge to investigate bugs across my TeeMob scripts, ship fixes and verify them in-game.
+
+`Self-hosted` · `Parallel agents` · `Automatic failover`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -94,11 +96,19 @@ Self-hosted dashboard for tracking and fixing bugs in srlAutoMax
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-Matches player logs from Discord to incident reports, down to the script build and game tick
+**Investigation** · Forge matches Discord uploads to incident reports by script build and game tick. Agents use replays to check how the game responded to each action.
 <br>
-Runs Codex and Claude Code in isolated checkouts to reproduce bugs, test changes and push fixes
+**Parallel fixes** · Codex or Claude Code agents work on independent srlAutoMax bugs in isolated checkouts. Separate agents review and test patches before Forge combines them for a final check.
 <br>
-Shows what each agent is working on and tracks whether fixes hold up in later runs
+**Follow-up** · Forge revisits blocked reports when the SDK changes and reopens bugs that return in later runs.
+
+I can watch each investigation in a live console and step in when an agent needs a decision. Once a fix syncs to TeeMob, Forge posts an update to Discord for players.
+
+**Fight Arena · Three clicks, zero entries**
+<br>
+The script clicked the door three times. The guard turned the player away every time.
+<br>
+An automatic gear change had removed the disguise. Forge verified the fix when a later run showed the player **inside the arena**.
 
 ---
 
