@@ -84,7 +84,7 @@ Every character plays its own way: its own task order, goals and banking habits
 
 ### Atlas Forge
 
-<img src="assets/atlas-forge.png" width="80" alt="">
+<img src="assets/atlas-forge.png" width="80" alt="Atlas Forge">
 
 I built Atlas Forge to investigate bugs across my TeeMob scripts, ship fixes and verify them in-game.
 
